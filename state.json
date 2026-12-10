@@ -4,7 +4,7 @@
   "repo": "PyAutoEyes",
   "status": "yellow",
   "headline": "331 figures · 4 behind",
-  "updated": "2026-12-03T03:11:30Z",
+  "updated": "2026-12-10T18:57:53Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoEyes/",
   "items": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "severity": "yellow",
-      "text": "lens: 9 open critiques",
+      "text": "lens: 8 open critiques",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autolens/cluster_usability.md",
       "prompt": "Use the eyes skill. review --instance lens"
     },
