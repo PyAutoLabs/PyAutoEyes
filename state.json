@@ -4,54 +4,54 @@
   "repo": "PyAutoEyes",
   "status": "yellow",
   "headline": "331 figures · 4 behind",
-  "updated": "2026-12-13T18:30:48Z",
+  "updated": "2026-12-14T20:03:52Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoEyes/",
   "items": [
     {
       "severity": "yellow",
-      "text": "lens: behind (rendered 2026.8.17.1, released 2026.12.13.1)",
+      "text": "lens: behind (rendered 2026.8.17.1, released 2026.12.14.1)",
       "url": "https://github.com/PyAutoLabs/autolens_visualization",
       "prompt": "Use the eyes skill. survey --instance lens"
     },
     {
       "severity": "yellow",
-      "text": "lens: 9 open critiques",
+      "text": "lens: 8 open critiques",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autoarray/joint_inversion_epic.md",
       "prompt": "Use the eyes skill. review --instance lens"
     },
     {
       "severity": "yellow",
-      "text": "galaxy: behind (rendered 2026.10.23.1, released 2026.12.13.1)",
+      "text": "galaxy: behind (rendered 2026.10.23.1, released 2026.12.14.1)",
       "url": "https://github.com/PyAutoLabs/autogalaxy_visualization",
       "prompt": "Use the eyes skill. survey --instance galaxy"
     },
     {
       "severity": "yellow",
-      "text": "galaxy: 3 open critiques",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautohands/release_fires_visualization_dispatch.md",
+      "text": "galaxy: 2 open critiques",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md",
       "prompt": "Use the eyes skill. review --instance galaxy"
     },
     {
       "severity": "yellow",
-      "text": "fit: behind (rendered 2026.8.17.1, released 2026.12.13.1)",
+      "text": "fit: behind (rendered 2026.8.17.1, released 2026.12.14.1)",
       "url": "https://github.com/PyAutoLabs/autofit_visualization",
       "prompt": "Use the eyes skill. survey --instance fit"
     },
     {
       "severity": "yellow",
-      "text": "fit: 5 open critiques",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautohands/release_fires_visualization_dispatch.md",
+      "text": "fit: 4 open critiques",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autofit/search_extensibility_epic_report.md",
       "prompt": "Use the eyes skill. review --instance fit"
     },
     {
       "severity": "yellow",
-      "text": "cti: behind (rendered 2024.11.13.2, released 2026.12.13.1)",
+      "text": "cti: behind (rendered 2024.11.13.2, released 2026.12.14.1)",
       "url": "https://github.com/PyAutoLabs/autocti_visualization",
       "prompt": "Use the eyes skill. survey --instance cti"
     },
     {
       "severity": "yellow",
-      "text": "cti: 5 open critiques",
+      "text": "cti: 4 open critiques",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autocti_visualization/manifest_rendered_with_stale_in_mains_mode.md",
       "prompt": "Use the eyes skill. review --instance cti"
     }
