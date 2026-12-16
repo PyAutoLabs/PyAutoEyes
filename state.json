@@ -3,16 +3,10 @@
   "organ": "eyes",
   "repo": "PyAutoEyes",
   "status": "yellow",
-  "headline": "335 figures · 2 behind",
-  "updated": "2026-12-16T14:59:55Z",
+  "headline": "335 figures · 1 behind",
+  "updated": "2026-12-16T15:02:09Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoEyes/",
   "items": [
-    {
-      "severity": "yellow",
-      "text": "lens: behind (rendered 2026.12.15.1, released 2026.12.16.1)",
-      "url": "https://github.com/PyAutoLabs/autolens_visualization",
-      "prompt": "Use the eyes skill. survey --instance lens"
-    },
     {
       "severity": "yellow",
       "text": "lens: 8 open critiques",
