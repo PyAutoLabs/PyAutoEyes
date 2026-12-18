@@ -3,13 +3,19 @@
   "organ": "eyes",
   "repo": "PyAutoEyes",
   "status": "yellow",
-  "headline": "335 figures",
-  "updated": "2026-12-17T10:36:38Z",
+  "headline": "335 figures · 3 behind",
+  "updated": "2026-12-18T03:44:17Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoEyes/",
   "items": [
     {
       "severity": "yellow",
-      "text": "lens: 8 open critiques",
+      "text": "lens: behind (rendered 2026.12.17.1, released 2026.12.18.1)",
+      "url": "https://github.com/PyAutoLabs/autolens_visualization",
+      "prompt": "Use the eyes skill. survey --instance lens"
+    },
+    {
+      "severity": "yellow",
+      "text": "lens: 9 open critiques",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autoarray/joint_inversion_epic.md",
       "prompt": "Use the eyes skill. review --instance lens"
     },
@@ -21,9 +27,21 @@
     },
     {
       "severity": "yellow",
+      "text": "fit: behind (rendered 2026.12.17.1, released 2026.12.18.1)",
+      "url": "https://github.com/PyAutoLabs/autofit_visualization",
+      "prompt": "Use the eyes skill. survey --instance fit"
+    },
+    {
+      "severity": "yellow",
       "text": "fit: 4 open critiques",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autofit/search_extensibility_epic_report.md",
       "prompt": "Use the eyes skill. review --instance fit"
+    },
+    {
+      "severity": "yellow",
+      "text": "cti: behind (rendered 2026.12.17.1, released 2026.12.18.1)",
+      "url": "https://github.com/PyAutoLabs/autocti_visualization",
+      "prompt": "Use the eyes skill. survey --instance cti"
     },
     {
       "severity": "yellow",
