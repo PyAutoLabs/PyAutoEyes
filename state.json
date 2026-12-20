@@ -3,10 +3,16 @@
   "organ": "eyes",
   "repo": "PyAutoEyes",
   "status": "yellow",
-  "headline": "335 figures",
-  "updated": "2026-12-18T10:04:56Z",
+  "headline": "335 figures · 2 behind",
+  "updated": "2026-12-20T03:48:41Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoEyes/",
   "items": [
+    {
+      "severity": "yellow",
+      "text": "lens: behind (rendered 2026.12.18.1, released 2026.12.20.1)",
+      "url": "https://github.com/PyAutoLabs/autolens_visualization",
+      "prompt": "Use the eyes skill. survey --instance lens"
+    },
     {
       "severity": "yellow",
       "text": "lens: 10 open critiques",
@@ -18,6 +24,12 @@
       "text": "galaxy: 3 open critiques",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autoarray/plot_a_north_arrow_on_every_data.md",
       "prompt": "Use the eyes skill. review --instance galaxy"
+    },
+    {
+      "severity": "yellow",
+      "text": "fit: behind (rendered 2026.12.18.1, released 2026.12.20.1)",
+      "url": "https://github.com/PyAutoLabs/autofit_visualization",
+      "prompt": "Use the eyes skill. survey --instance fit"
     },
     {
       "severity": "yellow",
