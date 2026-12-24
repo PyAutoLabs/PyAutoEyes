@@ -3,16 +3,10 @@
   "organ": "eyes",
   "repo": "PyAutoEyes",
   "status": "yellow",
-  "headline": "360 figures · 2 behind",
-  "updated": "2026-12-24T03:55:41Z",
+  "headline": "360 figures",
+  "updated": "2026-12-24T03:58:05Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoEyes/",
   "items": [
-    {
-      "severity": "yellow",
-      "text": "lens: behind (rendered 2026.12.23.1, released 2026.12.24.1)",
-      "url": "https://github.com/PyAutoLabs/autolens_visualization",
-      "prompt": "Use the eyes skill. survey --instance lens"
-    },
     {
       "severity": "yellow",
       "text": "lens: 10 open critiques",
@@ -30,12 +24,6 @@
       "text": "fit: 4 open critiques",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autofit/search_extensibility_epic_report.md",
       "prompt": "Use the eyes skill. review --instance fit"
-    },
-    {
-      "severity": "yellow",
-      "text": "cti: behind (rendered 2026.12.23.1, released 2026.12.24.1)",
-      "url": "https://github.com/PyAutoLabs/autocti_visualization",
-      "prompt": "Use the eyes skill. survey --instance cti"
     },
     {
       "severity": "yellow",
