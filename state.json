@@ -2,14 +2,20 @@
   "schema_version": 1,
   "organ": "eyes",
   "repo": "PyAutoEyes",
-  "status": "yellow",
-  "headline": "360 figures · 2 behind",
-  "updated": "2026-12-25T11:08:38Z",
+  "status": "red",
+  "headline": "1 manifest(s) unavailable",
+  "updated": "2026-12-26T10:39:10Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoEyes/",
   "items": [
     {
+      "severity": "red",
+      "text": "cti: manifest unavailable",
+      "url": "https://github.com/PyAutoLabs/autocti_visualization",
+      "prompt": "Use the eyes skill. survey --instance cti"
+    },
+    {
       "severity": "yellow",
-      "text": "lens: 10 open critiques",
+      "text": "lens: 11 open critiques",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autoarray/joint_inversion_epic.md",
       "prompt": "Use the eyes skill. review --instance lens"
     },
