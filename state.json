@@ -2,17 +2,11 @@
   "schema_version": 1,
   "organ": "eyes",
   "repo": "PyAutoEyes",
-  "status": "red",
-  "headline": "1 manifest(s) unavailable",
-  "updated": "2026-12-26T10:39:10Z",
+  "status": "yellow",
+  "headline": "360 figures · 2 behind",
+  "updated": "2026-12-27T10:44:29Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoEyes/",
   "items": [
-    {
-      "severity": "red",
-      "text": "cti: manifest unavailable",
-      "url": "https://github.com/PyAutoLabs/autocti_visualization",
-      "prompt": "Use the eyes skill. survey --instance cti"
-    },
     {
       "severity": "yellow",
       "text": "lens: 11 open critiques",
@@ -45,8 +39,8 @@
     },
     {
       "severity": "yellow",
-      "text": "cti: 4 open critiques",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autocti_visualization/manifest_rendered_with_stale_in_mains_mode.md",
+      "text": "cti: 3 open critiques",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/autocti/cti_upkeep_epic.md",
       "prompt": "Use the eyes skill. review --instance cti"
     }
   ]
