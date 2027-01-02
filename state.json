@@ -4,7 +4,7 @@
   "repo": "PyAutoEyes",
   "status": "yellow",
   "headline": "360 figures · 2 behind",
-  "updated": "2026-12-27T10:44:29Z",
+  "updated": "2027-01-02T10:53:34Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoEyes/",
   "items": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "severity": "yellow",
-      "text": "galaxy: 3 open critiques",
+      "text": "galaxy: 4 open critiques",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autoarray/plot_a_north_arrow_on_every_data.md",
       "prompt": "Use the eyes skill. review --instance galaxy"
     },

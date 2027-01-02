@@ -9,7 +9,7 @@
 | [Instances](#instances) | 4 |
 | [Figures](#instances) | 360 |
 | [Behind](#instances) | 2 |
-| [Critiques](#instances) | 21 |
+| [Critiques](#instances) | 22 |
 
 ## Instances
 
@@ -248,12 +248,13 @@
 ## PyAutoGalaxy
 
 <!-- eyes:instance name=galaxy manifest=c7853580e523b565 -->
-<!-- eyes:context name=galaxy {"critiques":[["Plot a north arrow on every data image (imaging, interferometer, point source)","draft/feature/autoarray/plot_a_north_arrow_on_every_data.md"],["Sweep the retired `data_no_ellipse` toggle from configs and prose","draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md"],["Survey 03 \u2014 PyAutoEyes and autolens_visualization coverage per dataset type (2026-10-21, Explore worker, read-only)","draft/research/autolens_profiling/likelihood_lifecycle_epic_surveys/03_eyes_viz_coverage.md"]],"critiques_note":"","mind_url":"https://github.com/PyAutoLabs/PyAutoMind","survey":{"domains":{"ellipse":17,"imaging":11,"interferometer":13},"gaps":[],"orphans":[],"stale":[]},"survey_note":""} -->
+<!-- eyes:context name=galaxy {"critiques":[["Plot a north arrow on every data image (imaging, interferometer, point source)","draft/feature/autoarray/plot_a_north_arrow_on_every_data.md"],["Sweep `data_no_ellipse` from the visualization, assistant and Euclid repositories","draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid.md"],["Ellipse gallery: the multipole and the scaled multipole figures are the same picture","draft/maintenance/workspaces/ellipse_gallery_multipole_twins_look_the_same.md"],["Survey 03 \u2014 PyAutoEyes and autolens_visualization coverage per dataset type (2026-10-21, Explore worker, read-only)","draft/research/autolens_profiling/likelihood_lifecycle_epic_surveys/03_eyes_viz_coverage.md"]],"critiques_note":"","mind_url":"https://github.com/PyAutoLabs/PyAutoMind","survey":{"domains":{"ellipse":17,"imaging":11,"interferometer":13},"gaps":[],"orphans":[],"stale":[]},"survey_note":""} -->
 
 **Open critiques:**
 
 - [Plot a north arrow on every data image (imaging, interferometer, point source)](https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autoarray/plot_a_north_arrow_on_every_data.md) (`draft/feature/autoarray/plot_a_north_arrow_on_every_data.md`)
-- [Sweep the retired `data_no_ellipse` toggle from configs and prose](https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md) (`draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md`)
+- [Sweep `data_no_ellipse` from the visualization, assistant and Euclid repositories](https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid.md) (`draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid.md`)
+- [Ellipse gallery: the multipole and the scaled multipole figures are the same picture](https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/workspaces/ellipse_gallery_multipole_twins_look_the_same.md) (`draft/maintenance/workspaces/ellipse_gallery_multipole_twins_look_the_same.md`)
 - [Survey 03 — PyAutoEyes and autolens_visualization coverage per dataset type (2026-10-21, Explore worker, read-only)](https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autolens_profiling/likelihood_lifecycle_epic_surveys/03_eyes_viz_coverage.md) (`draft/research/autolens_profiling/likelihood_lifecycle_epic_surveys/03_eyes_viz_coverage.md`)
 
 ### ellipse
